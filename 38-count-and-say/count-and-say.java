@@ -3,6 +3,10 @@ class Solution {
 
         String res = "1";
 
+        if(n==1){
+            return res;
+        }
+
         for(int i=2;i<=n;i++){
 
             StringBuilder sb = new StringBuilder();
@@ -16,14 +20,18 @@ class Solution {
                     count++;
                 }else{
                     sb.append(count).append(prev);
-                    prev = curr;
-                    count =1;
+                    prev =curr;
+                    count=1;
                 }
             }
             sb.append(count).append(prev);
 
-            res = sb.toString();
+            res= sb.toString();
+
+
+
         }
+
         return res;
         
     }
